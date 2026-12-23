@@ -1,8 +1,10 @@
-# UltiStack
+# Distributed Intelligence Operating System (DIOS)
 
-**A local-first AI platform designed to maximize verified free-cloud offloading while retaining large-context local capability.**
+DIOS is a proposed local-first AI system. It plans tasks locally, checks what data may leave the device, and routes eligible work to cloud models. Local models handle sensitive tasks and verify returned results.
 
-Status: design and documentation in progress. An earlier local build demonstrated chat, vision/tool calls, coding edits with tests, and file-based voice. The integrated UltiStack privacy, routing, knowledge, and verification pipeline is planned, not deployed.
+**Architecture in progress.** An earlier local build demonstrated chat, vision, tool calls, tested code edits and file-based voice. The full privacy and routing pipeline remains a design. The repository URL retains the original project name.
+
+[Design](#design) · [Model roles](#planned-model-roles) · [Delivery plan](#delivery-plan) · [Project status](docs/status.md)
 
 ## Design
 
@@ -59,3 +61,7 @@ Author: Michael Tolson. No software license has been selected yet.
 ## Publication maintenance — 2026-11-15
 
 Public documentation was generalized to separate reusable project information from owner-specific operational context. Private handoffs retain necessary continuity. Review future public changes for personal identifiers, device inventory and private repository names. Earlier Git revisions are unchanged.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
